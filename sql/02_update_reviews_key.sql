@@ -1,0 +1,5 @@
+
+USE orderguard_db;
+
+ALTER TABLE fact_reviews
+ADD COLUMN review_record_key BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY FIRST;

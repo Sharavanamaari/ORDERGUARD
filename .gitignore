@@ -1,0 +1,23 @@
+.env
+
+# Environment and secrets
+.env
+.env.*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/
+*.log
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+# Dataset files - kept locally
+data/raw/
+data/processed/
