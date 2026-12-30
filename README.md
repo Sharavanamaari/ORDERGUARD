@@ -137,15 +137,18 @@ Brazilian E-Commerce Public Dataset by Olist.
 
 **Note:** Raw and processed datasets are excluded from this repository. They are maintained locally.
 
+
 ## Project Status
 
-Completed:
+<badge>Completed</badge>
+
 - Data preparation
 - Data quality investigation
 - MySQL warehouse creation and loading
 - Warehouse integrity validation
 - Four-page Power BI dashboard
 - Business insights and recommendations
+- GitHub repository published
 
 Successfully published on GitHub. Source code, Power BI dashboard, documentation, and dashboard screenshots are available.
 ## 📊 Power BI Dashboard
