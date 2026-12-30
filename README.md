@@ -148,3 +148,22 @@ Completed:
 - Business insights and recommendations
 
 GitHub deployment is in progress.
+## 📊 Power BI Dashboard
+
+ORDERGUARD includes four interactive Power BI dashboard pages covering marketplace operations and customer experience.
+
+### 1. Executive Overview
+![Executive Overview](screenshots/executive_overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](screenshots/sales_analysis.png)
+
+### 3. Customer Experience
+![Customer Experience](screenshots/customer_experience.png)
+
+### 4. Seller Performance
+![Seller Performance](screenshots/seller_performance.png)
+
+**Dashboard File:** [Download ORDERGUARD Power BI Dashboard](ORDERGUARD.pbix)
+
+**Dashboard PDF:** [View Dashboard PDF](ORDERGUARD_Dashboard.pdf)
