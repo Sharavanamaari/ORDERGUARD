@@ -147,7 +147,7 @@ Completed:
 - Four-page Power BI dashboard
 - Business insights and recommendations
 
-GitHub deployment is in progress.
+Successfully published on GitHub. Source code, Power BI dashboard, documentation, and dashboard screenshots are available.
 ## 📊 Power BI Dashboard
 
 ORDERGUARD includes four interactive Power BI dashboard pages covering marketplace operations and customer experience.
